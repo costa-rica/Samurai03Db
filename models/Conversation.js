@@ -1,12 +1,11 @@
 const { DataTypes } = require("sequelize");
 const sequelize = require("./_connection");
 
-const Session = sequelize.define("Session", {
+const Conversation = sequelize.define("Conversation", {
   userId: {
-    type: DataTypes.INTEGER,
+    type: DataTypes.STRING,
     allowNull: false,
   },
-
 });
 
-module.exports = Session;
+module.exports = Conversation;

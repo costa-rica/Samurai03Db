@@ -2,7 +2,7 @@ const { DataTypes } = require("sequelize");
 const sequelize = require("./_connection");
 
 const Message = sequelize.define("Message", {
-  userId: {
+  conversationId: {
     type: DataTypes.INTEGER,
     allowNull: false,
   },
@@ -10,7 +10,10 @@ const Message = sequelize.define("Message", {
     type: DataTypes.STRING,
     allowNull: false,
   },
-
+  role: {
+    type: DataTypes.ENUM("user", "samurai"),
+    allowNull: false,
+  },
 });
 
 module.exports = Message;

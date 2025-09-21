@@ -1,7 +1,7 @@
 {
-  "name": "samurai02db",
+  "name": "samurai03db",
   "version": "1.0.0",
-  "description": "``` APP_NAME=Samurai02 JWT_SECRET=Samurai02_SECRET NAME_DB=samurai02.db PATH_DATABASE=/home/shared/databases/Samurai02/ ```",
+  "description": "``` APP_NAME=Samurai03 JWT_SECRET=Samurai03_SECRET NAME_DB=samurai03.db PATH_DATABASE=/home/shared/databases/Samurai03/ ```",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
